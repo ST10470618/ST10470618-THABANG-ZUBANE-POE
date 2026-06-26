@@ -1,0 +1,11 @@
+C:\Users\thaba\source\repos\CyberSecurityChatbotGUI\CyberSecurityChatbotGUI\obj\Debug\CyberSecurityChatbotGUI.csproj.AssemblyReference.cache
+C:\Users\thaba\source\repos\CyberSecurityChatbotGUI\CyberSecurityChatbotGUI\obj\Debug\CyberSecurityChatbotGUI.MainForm.resources
+C:\Users\thaba\source\repos\CyberSecurityChatbotGUI\CyberSecurityChatbotGUI\obj\Debug\CyberSecurityChatbotGUI.Properties.Resources.resources
+C:\Users\thaba\source\repos\CyberSecurityChatbotGUI\CyberSecurityChatbotGUI\obj\Debug\CyberSecurityChatbotGUI.csproj.GenerateResource.cache
+C:\Users\thaba\source\repos\CyberSecurityChatbotGUI\CyberSecurityChatbotGUI\obj\Debug\CyberSecurityChatbotGUI.csproj.CoreCompileInputs.cache
+C:\Users\thaba\source\repos\CyberSecurityChatbotGUI\CyberSecurityChatbotGUI\bin\Debug\Assets\greeting.wav
+C:\Users\thaba\source\repos\CyberSecurityChatbotGUI\CyberSecurityChatbotGUI\bin\Debug\CyberSecurityChatbotGUI.exe.config
+C:\Users\thaba\source\repos\CyberSecurityChatbotGUI\CyberSecurityChatbotGUI\bin\Debug\CyberSecurityChatbotGUI.exe
+C:\Users\thaba\source\repos\CyberSecurityChatbotGUI\CyberSecurityChatbotGUI\bin\Debug\CyberSecurityChatbotGUI.pdb
+C:\Users\thaba\source\repos\CyberSecurityChatbotGUI\CyberSecurityChatbotGUI\obj\Debug\CyberSecurityChatbotGUI.exe
+C:\Users\thaba\source\repos\CyberSecurityChatbotGUI\CyberSecurityChatbotGUI\obj\Debug\CyberSecurityChatbotGUI.pdb
